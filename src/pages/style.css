@@ -1,0 +1,150 @@
+/* Reset and base styles */
+body {
+  margin: 40px;
+  font-family: Georgia, Arial, Helvetica, sans-serif;
+  background-color: #f0edca;
+  color: #000;
+  line-height: 1.6;
+  text-align: center;
+}
+
+h1 {
+  color: #CD5C5C;
+  font-family: Georgia;
+  font-size: 48px;
+}
+ 
+
+h2 {
+  color: #CD5C5C;
+  font-family: Georgia;
+  font-size: 36px;
+}
+
+h3 {
+  color: #CD5C5C;
+  font-family: Georgia;
+  font-size: 18px;
+}
+
+p {
+  color: rgba(77, 16, 16, 0.591);
+  font-size: 14px;
+  font-family: Georgia;
+  margin: 20px 0;
+  line-height: 2.5;  /* increase line spacing */
+  max-width: 900px; /* limit line length for readability */
+}
+
+/* Buttons */
+button {
+  background-color: #b7aacf;
+  margin: 5px;
+  font-size: 18px;
+  font-family: Georgia;
+  color: #FFFFFF;
+  padding: 5px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 6px rgba(211, 120, 186, 0.2);
+}
+
+button:hover {
+  transform: scale(1.025);
+  background-color:  #9e8ebf;
+  box-shadow: 0 6px 10px rgba(113, 8, 83, 0.2);
+}
+
+ul, li {
+  color: rgba(77, 16, 16, 0.591);
+  font-size: 13px;
+  font-family: Georgia;
+  margin: 15px;
+  line-height: 2;
+  text-align: center;  /* you can set center if you want */
+  list-style-position: inside; /* keeps bullets close to text */
+}
+
+/* Links */
+a, .link {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.link {
+  text-decoration: underline;
+  color: rgba(77, 16, 16, 0.75);
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+.link:hover {
+  color: #ab5858;
+}
+
+/* Header container used across pages */
+.header2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  padding: 20px 0;
+}
+
+.header2 h2 {
+  font-size: 32px;
+  margin: 10px 0;
+}
+
+.header2 img {
+  max-width: 90%;
+  height: auto;
+  margin: 20px 0;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Education section */
+.education {
+  font-size: 16px;
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 10px;
+}
+
+.responsive-img {
+  max-width: 100%;  /* Image won't exceed container width */
+  height: auto;     /* Keeps aspect ratio */
+  display: block;   /* Avoid inline spacing issues */
+  margin: 0 auto;   /* Center the image */
+  border-radius: 10px; /* optional rounded corners */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25); /* shadow effect */
+}
+
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .header2 h2 {
+    font-size: 24px;
+  }
+
+  .education {
+    font-size: 14px;
+  }
+
+  .header2 img {
+    max-width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  .finance-bot {
+    margin: 20px;
+    padding: 15px;
+  }
+}

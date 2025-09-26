@@ -1,0 +1,55 @@
+
+#FinanceBot {
+  margin: 40px auto;       /* vertical space and center horizontally */
+  padding: 5px;           /* inner spacing */
+  max-width: 675px;        /* optional, keeps content from stretching too wide */
+  text-align: center;
+  background-color: #f0edca;
+  border-radius: 5px;       /* optional styling */
+  box-shadow: 0 0 4px rgba(0,0,0,0.1);
+}
+
+#FinanceBot p {
+  font-size: 14px;
+  margin: 5px;
+}
+
+
+#FinanceBot h1 {
+  margin-top: 30px;
+}
+
+#FinanceBot .badges-display {
+  margin-top: 8px;
+  display: inline-flex;
+  justify-content: center;
+  gap: 5px;
+  font-size: 13px;
+  color: rgba(77, 16, 16, 0.591);
+}
+
+
+.progress-percentage {
+  font-size: 10px;
+  color: rgba(77, 16, 16, 0.591);
+  margin-top: 0px;
+}
+
+.progress-bar {
+  width: 35%;
+  height: 10px;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 10px auto;
+  box-shadow: 0 2px 2px rgba(0, 0, 0, 0.1);
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #bb9ace, #866bac);
+  transition: width 0.3s ease;
+}
+
+
+
